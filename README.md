@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Aman Shukla 👋
 
-<!--
-**amanshukla143/amanshukla143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BS in Electronic Systems** @ IIT Madras | **Major Program** @ IIT Ropar  
+💻 Exploring **Python, C Programming, Google Cloud & Generative AI**  
+🌱 Active participant at **GDG Events & AI Winter Schools**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, C, HTML/CSS
+- **Cloud & AI:** Google Cloud Platform (GCP), Cloud Shell, Prompt Engineering
+- **Tools:** Git, GitHub, VS Code, Linux CLI
+
+---
+
+### 📊 GitHub Activity
+![Aman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=amanshukla143&show_icons=true&theme=tokyonight)
+
+---
+
+### 🤝 Connect With Me
+- 📍 India
+- 💡 Open to collaborating on Python scripts, Cloud labs, and student tech communities!
